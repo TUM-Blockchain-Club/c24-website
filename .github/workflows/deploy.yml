@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: 22
       - name: Install Vercel CLI
-        run: pnpm add --global vercel@59.16.0
+        run: npm install --global vercel@59.16.0
       - name: Verify deployment repository
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}

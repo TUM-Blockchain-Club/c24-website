@@ -1,24 +1,40 @@
-# Dependabot configuration (maintenance mode: security fixes only).
-# open-pull-requests-limit: 0 turns off routine version updates, so this repository only
-# gets a PR when a dependency has a published vulnerability (requires "Dependabot security
-# updates" to be enabled in the org or repo settings).
+# Dependabot configuration.
+# - Security updates: a PR as soon as a vulnerability affecting a dependency is published,
+#   with no waiting period (requires "Dependabot security updates" to be enabled in the
+#   org or repo settings).
+# - Version updates: checked weekly. New releases must be 3 days old before Dependabot
+#   proposes them (cooldown), which protects against hijacked or quickly-yanked releases.
+# - Minor/patch releases and major releases each arrive as one grouped PR, which keeps
+#   the number of PRs low for a repository that is not under active development.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: "/"
     schedule:
       interval: weekly
-    open-pull-requests-limit: 0
+      day: monday
+      time: "06:00"
+      timezone: Europe/Berlin
+    cooldown:
+      default-days: 3
+    open-pull-requests-limit: 5
     groups:
       security:
         applies-to: security-updates
         patterns: ["*"]
+      minor-and-patch:
+        applies-to: version-updates
+        update-types: [minor, patch]
+      major:
+        applies-to: version-updates
+        update-types: [major]
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: weekly
-    open-pull-requests-limit: 0
+      interval: monthly
+      timezone: Europe/Berlin
+    cooldown:
+      default-days: 3
     groups:
-      security:
-        applies-to: security-updates
+      github-actions:
         patterns: ["*"]

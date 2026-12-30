@@ -1,11 +1,9 @@
 packages:
   - .
 
-# pnpm fails the install when a dependency has an undecided build script. Neither
-# script is needed: esbuild's binary comes from its platform package, and
-# core-js-pure only prints a funding message.
+# pnpm fails the install when a dependency has an undecided build script.
+# esbuild does not need its script: the binary comes from its platform package.
 allowBuilds:
-  core-js-pure: false
   esbuild: false
 
 overrides:
@@ -15,5 +13,3 @@ overrides:
   'probe-image-size@7': ^7.5.0
   'semver@7': ^7.8.6
   'ws@8': ^8.23.0
-  "@storybook/builder-webpack5>webpack-dev-middleware": "7.4.6"
-  "postcss-selector-parser@6": "7.1.8"

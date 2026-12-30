@@ -14,7 +14,7 @@ const AcademicTrack = () => {
           </Text>
         </div>
         <div className="w-full flex justify-center">
-          <Text as={"p"} className="text-left sm:max-w-[42rem]">
+          <Text as={"p"} className="text-left sm:max-w-2xl">
             We are delighted to announce the <b>Call for Extended Abstracts</b>{" "}
             for the academic track at the 2024 TUM Blockchain Conference. This
             track is part of the research track and hosted in collaboration with

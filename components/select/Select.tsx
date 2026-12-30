@@ -69,7 +69,7 @@ const SelectContent = React.forwardRef<
       <RadixSelect.Content
         {...contentProps}
         className={classNames(
-          "overflow-hidden bg-black border border-white z-[999] w-full",
+          "overflow-hidden bg-black border border-white z-999 w-full",
           className,
         )}
         ref={forwardRef}
@@ -99,7 +99,7 @@ const SelectLabel = React.forwardRef<SelectLabelElement, SelectLabelProps>(
 
     return (
       <Text
-        className={classNames(className, "!text-gray-300 !leading-3")}
+        className={classNames(className, "text-gray-300! leading-3!")}
         textType={"small"}
       >
         <RadixSelect.Label {...labelProps} ref={forwardRef} />
@@ -141,7 +141,7 @@ const SelectItem = React.forwardRef<SelectItemElement, SelectItemProps>(
       <RadixSelect.Item
         {...itemProps}
         className={classNames(
-          "pr-2 pl-2 hover:cursor-pointer leading-none flex items-center !relative select-non data-[disabled]:!text-gray-500 data-[disabled]:pointer-events-none data-[highlighted]:outline-none",
+          "pr-2 pl-2 hover:cursor-pointer leading-none flex items-center relative! select-non data-disabled:text-gray-500! data-disabled:pointer-events-none data-highlighted:outline-hidden",
           className,
         )}
         ref={forwardRef}

@@ -26,7 +26,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
   return (
     <div
       className={classNames(
-        "fixed inset-0 z-[9999] transition-transform transform",
+        "fixed inset-0 z-9999 transition-transform transform",
         {
           "translate-x-0": isOpen,
           "translate-x-full": !isOpen,
@@ -34,7 +34,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
       )}
     >
       <div
-        className="fixed inset-0 bg-black bg-opacity-50"
+        className="fixed inset-0 bg-black/50"
         onClick={onClose}
       ></div>
       <div className="fixed right-0 top-0 h-full w-64 bg-black p-6 shadow-lg">
@@ -121,7 +121,7 @@ export const Header = React.forwardRef<HeaderElement, HeaderProps>(
           {...propRest}
           className={classNames(
             className,
-            "fixed z-[9999] w-full py-4 flex justify-center items-center px-6 md:px-12 lg:px-24 transition-all duration-300",
+            "fixed z-9999 w-full py-4 flex justify-center items-center px-6 md:px-12 lg:px-24 transition-all duration-300",
             {
               "dark:bg-black/50 backdrop-blur-md": isScrolled,
               "bg-transparent": !isScrolled,

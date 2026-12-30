@@ -72,7 +72,7 @@ const Venue = () => {
           rel="noopener noreferrer"
           className="block"
         >
-          <div className="relative -translate-y-[50%] bg-black mx-auto border-gradient-tbc border-2 text-center max-w-[250px] sm:max-w-[400px] py-4 sm:py-8">
+          <div className="relative translate-y-[-50%] bg-black mx-auto border-gradient-tbc border-2 text-center max-w-[250px] sm:max-w-[400px] py-4 sm:py-8">
             <Text as="p" textType={"sub_title"}>
               Deutsches Museum
             </Text>

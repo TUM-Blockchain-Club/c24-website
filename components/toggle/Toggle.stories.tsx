@@ -17,6 +17,6 @@ type Story = StoryObj<typeof meta>;
 
 export const Normal: Story = {
   args: {
-    children: <Text className="!text-inherit">Toggle</Text>,
+    children: <Text className="text-inherit!">Toggle</Text>,
   },
 };

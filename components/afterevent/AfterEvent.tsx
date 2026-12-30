@@ -15,7 +15,7 @@ type AfterEventProps = {
 
 const AfterEvent = (props: AfterEventProps) => {
   return (
-    <div className="w-full relative pb-32 border border-gradient-tbc max-w-[280px] sm:max-w-[30rem] p-6">
+    <div className="w-full relative pb-32 border border-gradient-tbc max-w-[280px] sm:max-w-120 p-6">
       <div className="relative w-full h-[150px]">
         <Image
           alt={props.title}
@@ -28,7 +28,7 @@ const AfterEvent = (props: AfterEventProps) => {
       <div className="w-full flex justify-center mt-10">
         <Text
           textType={"sub_title"}
-          className="text-center max-w-[250px] sm:max-w-[42rem]"
+          className="text-center max-w-[250px] sm:max-w-2xl"
         >
           {props.title}
         </Text>
@@ -36,7 +36,7 @@ const AfterEvent = (props: AfterEventProps) => {
       <div className="w-full flex justify-center">
         <Text
           textType={"paragraph"}
-          className="text-center max-w-[250px] sm:max-w-[42rem]"
+          className="text-center max-w-[250px] sm:max-w-2xl"
         >
           {props.date}
         </Text>
@@ -45,7 +45,7 @@ const AfterEvent = (props: AfterEventProps) => {
         <Text
           textType={"lgsmall"}
           as="p"
-          className="text-left text-gray-400 max-w-[250px] sm:max-w-[42rem]"
+          className="text-left text-gray-400 max-w-[250px] sm:max-w-2xl"
         >
           {props.desc}
         </Text>

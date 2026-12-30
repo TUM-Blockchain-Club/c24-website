@@ -50,7 +50,7 @@ const Sparkle = () => {
         <Spline
           scene={"https://prod.spline.design/LvzD1uPG26gSdiXR/scene.splinecode"}
           className={
-            "absolute opacity-50 !h-screen lg:!h-[150vh] lg:top-[calc(-150vh/5)] top-0 left-0"
+            "absolute opacity-50 h-screen! lg:h-[150vh]! lg:top-[-30vh] top-0 left-0"
           }
           style={{ width: "100vw" }}
           ref={splineRef}

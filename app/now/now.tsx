@@ -101,7 +101,7 @@ const Now: React.FC<NowProps> = ({ sessions, simulatedDate }) => {
               </Text>
             </div>
           </div>
-          <div className={"flex flex-col pt-24 flex-grow"}>
+          <div className={"flex flex-col pt-24 grow"}>
             <div
               className={
                 "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-5 md:flex-row h-full flex-wrap gap-8"
@@ -196,7 +196,7 @@ const Now: React.FC<NowProps> = ({ sessions, simulatedDate }) => {
                           <div className="flex flex-col gap-1">
                             <Text
                               textType={"paragraph"}
-                              className="text-ellipsis overflow-ellipsis"
+                              className="text-ellipsis"
                             >
                               {nextSession.title}
                             </Text>

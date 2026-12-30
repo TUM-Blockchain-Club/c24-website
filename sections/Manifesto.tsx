@@ -10,7 +10,7 @@ const Manifesto = () => {
           </Text>
         </div>
         <div className="w-full flex justify-center">
-          <Text as={"p"} className="text-left sm:max-w-[42rem]">
+          <Text as={"p"} className="text-left sm:max-w-2xl">
             We are committed to advancing the blockchain ecosystem by bringing
             together the <b>next generation of builders and thinkers</b> in web3
             in a non-profit setting where technology and open discourse take

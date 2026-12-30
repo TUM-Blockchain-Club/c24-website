@@ -53,15 +53,15 @@ export const Session = React.forwardRef<SessionElement, SessionProps>(
         {...divProps}
         className={classNames(
           className,
-          "border w-full flex p-4 flex-col gap-4 bg-opacity-40",
+          "border w-full flex p-4 flex-col gap-4",
           {
-            "bg-green-950": session.track === "Education Track",
-            "bg-yellow-950": session.track === "Research Track",
-            "bg-blue-950": session.track === "Ecosystem Track",
-            "bg-purple-950": session.track === "Research Track",
-            "bg-red-950": session.track === "Regulation Track",
-            "bg-orange-950": session.track === "Academic Track",
-            "bg-teal-950": session.track === "Application Track",
+            "bg-green-950/40": session.track === "Education Track",
+            "bg-yellow-950/40": session.track === "Research Track",
+            "bg-blue-950/40": session.track === "Ecosystem Track",
+            "bg-purple-950/40": session.track === "Research Track",
+            "bg-red-950/40": session.track === "Regulation Track",
+            "bg-orange-950/40": session.track === "Academic Track",
+            "bg-teal-950/40": session.track === "Application Track",
           },
         )}
         ref={ref}
@@ -69,7 +69,7 @@ export const Session = React.forwardRef<SessionElement, SessionProps>(
         <div className="flex w-full flex-col gap-2">
           <div className="flex flex-col md:flex-row justify-between w-full gap-1">
             <div
-              className={classNames("flex-grow w-full", {
+              className={classNames("grow w-full", {
                 "md:max-w-[450px]": !session.isSpecialSession,
                 "md:max-w-[400px]": session.isSpecialSession,
               })}

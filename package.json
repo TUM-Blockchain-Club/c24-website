@@ -58,5 +58,5 @@
     "*.js": "eslint --cache --fix",
     "*.{js,css,md,ts,tsx}": "prettier --write"
   },
-  "packageManager": "pnpm@11.3.0"
+  "packageManager": "pnpm@11.28.9"
 }

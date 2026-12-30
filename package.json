@@ -21,7 +21,7 @@
     "@radix-ui/react-slot": "^1.5.4",
     "@radix-ui/react-toggle": "^1.2.5",
     "@splinetool/react-spline": "4.2.0",
-    "@splinetool/runtime": "^1.12.98",
+    "@splinetool/runtime": "^2.0.259",
     "@vercel/speed-insights": "^2.1.1",
     "class-variance-authority": "^0.7.1",
     "classnames": "^2.5.1",

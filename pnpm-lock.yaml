@@ -42,10 +42,10 @@ importers:
         version: 1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@splinetool/react-spline':
         specifier: 4.2.0
-        version: 4.2.0(@splinetool/runtime@1.12.98)(next@16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 4.2.0(@splinetool/runtime@2.0.259)(next@16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@splinetool/runtime':
-        specifier: ^1.12.98
-        version: 1.12.98
+        specifier: ^2.0.259
+        version: 2.0.259
       '@vercel/speed-insights':
         specifier: ^2.1.1
         version: 2.1.1(next@16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -1592,8 +1592,8 @@ packages:
       next:
         optional: true
 
-  '@splinetool/runtime@1.12.98':
-    resolution: {integrity: sha512-UWZH/+4XtNgMMgmDiWhZS55WOwUDGuTj4uH6fiZV6Jol3d3v3z1RRBObspx8GMio0HajOYGg7FJ8TZdyBdpW4A==}
+  '@splinetool/runtime@2.0.259':
+    resolution: {integrity: sha512-aFemuRXx/kpiEhCaN1psQM74F/BTJ65EVpcoTK66vmYBvn9j37Rek0PY38SoHhZdu3ZIDoE17OX4lx+A0g44AA==}
 
   '@storybook/addon-a11y@11.1.2':
     resolution: {integrity: sha512-I2LTJq99tHMFAhE3Fd3vw8vjUXvGh5ty6fWm4DXmSPdyBHWhZf9Z+WmLDsRRTQAyOX1xs0Yw8ykr5xeBCwjsqw==}
@@ -4926,9 +4926,9 @@ snapshots:
 
   '@rtsao/scc@1.1.0': {}
 
-  '@splinetool/react-spline@4.2.0(@splinetool/runtime@1.12.98)(next@16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@splinetool/react-spline@4.2.0(@splinetool/runtime@2.0.259)(next@16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@splinetool/runtime': 1.12.98
+      '@splinetool/runtime': 2.0.259
       blurhash: 2.0.5
       lodash.debounce: 4.0.8
       react: 19.3.1
@@ -4938,7 +4938,7 @@ snapshots:
     optionalDependencies:
       next: 16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  '@splinetool/runtime@1.12.98':
+  '@splinetool/runtime@2.0.259':
     dependencies:
       on-change: 4.0.0
       semver-compare: 1.0.0

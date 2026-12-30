@@ -1,11 +1,11 @@
 import { Button } from "@/components/button";
 import { Text } from "@/components/text";
 import { Speaker as SpeakerComponent } from "@/components/speaker";
-import { useSpeaker } from "@/hooks/useSpeaker";
+import { fetchSpeakers } from "@/util/contentful";
 import { Link } from "@/components/link";
 
 const Speaker = async () => {
-  const speakers = await useSpeaker(12);
+  const speakers = await fetchSpeakers(12);
 
   return (
     <section

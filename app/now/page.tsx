@@ -1,8 +1,8 @@
-import { useSession } from "@/hooks/useSession";
+import { fetchSessions } from "@/util/contentful";
 import Now from "@/app/now/now";
 
 export default async function NowPage() {
-  const sessions = await useSession();
+  const sessions = await fetchSessions();
 
   return (
     <Now

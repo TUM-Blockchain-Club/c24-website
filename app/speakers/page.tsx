@@ -1,10 +1,10 @@
 import { Container } from "@/components/container";
 import { Speaker as SpeakerComponent } from "@/components/speaker";
 import { Text } from "@/components/text";
-import { useSpeaker } from "@/hooks/useSpeaker";
+import { fetchSpeakers } from "@/util/contentful";
 
 const SpeakersPage = async () => {
-  const speakers = await useSpeaker();
+  const speakers = await fetchSpeakers();
 
   return (
     <div className={"flex justify-center"}>

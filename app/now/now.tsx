@@ -36,13 +36,9 @@ const Now: React.FC<NowProps> = ({ sessions, simulatedDate }) => {
 
   useEffect(() => {
     if (newVersionAvailable) {
-      handleRefresh();
+      window.location.reload();
     }
   }, [newVersionAvailable]);
-
-  const handleRefresh = () => {
-    window.location.reload();
-  };
 
   // Re-render the page every minute
   useEffect(() => {

@@ -8,7 +8,7 @@ const Sparkle = () => {
   const splineRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    let canvasElement = splineRef.current?.querySelector("canvas");
+    const canvasElement = splineRef.current?.querySelector("canvas");
 
     const handleWheel = (e: WheelEvent) => e.preventDefault();
     const handleTouch = (e: TouchEvent) => e.preventDefault();

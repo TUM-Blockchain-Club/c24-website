@@ -24,7 +24,7 @@ export const Footer = React.forwardRef<FooterElement, FooterProps>(
         id={"footer"}
         className={classNames(
           className,
-          "flex z-10 justify-center items-center justify-items-center bg-gradient-to-b from-black from-10% to-[rgba(0,0,0,0.66)] to-80%",
+          "flex z-10 justify-center items-center justify-items-center bg-linear-to-b from-black from-10% to-[rgba(0,0,0,0.66)] to-80%",
         )}
         ref={ref}
       >

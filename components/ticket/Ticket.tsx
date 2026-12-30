@@ -64,11 +64,13 @@ export const Ticket = React.forwardRef<TicketElement, TicketProps>(
             " w-full h-[2px]"
           }
         ></div>
-        <div className="p-6 space-y-2">
-          <Text textType={"paragraph"}>
-            Grant access to:
-            <br />
-          </Text>
+        <div className="p-6 flex flex-col gap-2">
+          <div>
+            <Text textType={"paragraph"}>
+              Grant access to:
+              <br />
+            </Text>
+          </div>
           <div className="flex items-center">
             <div className="w-[14px] h-[14x]">
               <Image

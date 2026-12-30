@@ -25,7 +25,7 @@ export const Workshop = React.forwardRef<WorkshopElement, WorkshopProps>(
       <div
         className={classNames(
           className,
-          "flex flex-col border-[1px] border-white p-6 mt-10 hover:scale-[102%] duration-500 ease-in-out",
+          "flex flex-col border border-white p-6 mt-10 hover:scale-[102%] duration-500 ease-in-out",
         )}
         {...restProps}
       >

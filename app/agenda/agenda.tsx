@@ -65,7 +65,7 @@ export const Agenda: React.FC<AgendaProps> = ({ sessions }) => {
                 >
                   <Text
                     textType={"small"}
-                    className="!text-inherit text-center"
+                    className="text-inherit! text-center"
                     as="p"
                   >
                     {date.toLocaleDateString("en-DE", {
@@ -153,7 +153,7 @@ export const Agenda: React.FC<AgendaProps> = ({ sessions }) => {
                       )}
                       className={classNames(
                         "h-px my-16 bg-gradient-tbc w-full text-center overflow-visible",
-                        "after:bg-black after:px-4 after:relative after:-top-[0.75em]",
+                        "after:bg-black after:px-4 after:relative after:top-[-0.75em]",
                         "after:content-[attr(attr-text)]",
                       )}
                     />

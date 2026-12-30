@@ -46,9 +46,9 @@ export const FAQ: React.FC<FAQProps> = ({ items, contactEmail }) => {
                   {item.question}
                 </Text>
                 {openIndex === index ? (
-                  <ChevronUpIcon className="w-5 h-5 flex-shrink-0" />
+                  <ChevronUpIcon className="w-5 h-5 shrink-0" />
                 ) : (
-                  <ChevronDownIcon className="w-5 h-5 flex-shrink-0" />
+                  <ChevronDownIcon className="w-5 h-5 shrink-0" />
                 )}
               </button>
               {openIndex === index && (

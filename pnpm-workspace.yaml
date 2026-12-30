@@ -1,6 +1,15 @@
 packages:
   - .
 
+# pnpm fails the install when a dependency has an undecided build script.
+# esbuild does not need its script: the binary comes from its platform package.
+allowBuilds:
+  esbuild: false
+
 overrides:
-  "@storybook/builder-webpack5>webpack-dev-middleware": "7.4.5"
-  "postcss-selector-parser@6": "7.1.6"
+  'cross-spawn@7': ^7.1.1
+  'minimatch@11': ^11.0.25
+  'postcss-selector-parser@7': ^7.1.8
+  'probe-image-size@7': ^7.5.0
+  'semver@7': ^7.8.6
+  'ws@8': ^8.23.0

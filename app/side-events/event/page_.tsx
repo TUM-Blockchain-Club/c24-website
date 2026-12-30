@@ -3,6 +3,7 @@ import { Text } from "@/components/text";
 import { sideEventsItems } from "@/constants/SideEventData";
 import Image from "next/image";
 import NextLink from "next/link";
+import { redirect } from "next/navigation";
 
 export async function generateStaticParams() {
   const eventItems = sideEventsItems.filter((event) => event.subpage);
@@ -11,11 +12,15 @@ export async function generateStaticParams() {
   }));
 }
 
-export default function Page({ params }: { params: { event: string } }) {
-  const event = sideEventsItems.find((obj) => obj.url == params.event);
+export default async function Page({
+  params,
+}: {
+  params: Promise<{ event: string }>;
+}) {
+  const { event: eventUrl } = await params;
+  const event = sideEventsItems.find((obj) => obj.url == eventUrl);
   if (!event) {
-    window.location.href = "/";
-    return;
+    redirect("/");
   }
   return (
     <div className={"overflow-x-hidden"}>

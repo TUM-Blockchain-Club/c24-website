@@ -18,7 +18,7 @@ const Sponsors = () => {
           alt="Sui"
           sponsorType={"platinum"}
           link="https://sui.io/"
-          className={"!p-0"}
+          className={"p-0!"}
           imageSrc={"/sponsors/sui_logo.png"}
         ></Sponsor>
       </div>
@@ -62,7 +62,7 @@ const Sponsors = () => {
         <Sponsor
           alt="XRP Ledger"
           sponsorType="silver"
-          className={"!p-2"}
+          className={"p-2!"}
           link="https://www.xrpl-commons.org/"
           imageSrc={"/sponsors/xrpl.png"}
         />
@@ -151,7 +151,7 @@ const Sponsors = () => {
           alt="Ethereum Name Service"
           sponsorType="bronze"
           link="https://ens.domains"
-          className={"!p-10"}
+          className={"p-10!"}
           imageSrc={"/sponsors/ens_logo.png"}
         />
         <Sponsor

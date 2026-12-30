@@ -3,10 +3,10 @@ export const dynamic = "force-static";
 import Agenda from "@/app/agenda/agenda";
 import { Container } from "@/components/container";
 import { Text } from "@/components/text";
-import { useSession } from "@/hooks/useSession";
+import { fetchSessions } from "@/util/contentful";
 
 const AgendaPage = async () => {
-  const sessions = await useSession();
+  const sessions = await fetchSessions();
 
   return (
     <div className={"flex justify-center"}>

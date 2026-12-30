@@ -14,7 +14,7 @@ export default function PaperSubmission() {
               <Text textType={"sub_hero"} className="text-gradient text-left">
                 Academic Track
               </Text>
-              <div className="flex-grow" />
+              <div className="grow" />
               <div className="flex mt-8 lg:mt-0 space-x-8 max-w-[200px] md:max-w-full">
                 <div className="h-full">
                   <Image

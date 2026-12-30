@@ -4,20 +4,16 @@ import { useEffect, useRef } from "react";
 
 const lerp = (x: number, y: number, a: number) => x * (1 - a) + y * a;
 
-const Canvas = (props: any) => {
+const Canvas = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  var called = false;
   useEffect(() => {
-    if (called) return;
-    called = true;
-
     const width = window.innerWidth;
     const height = document.documentElement.scrollHeight;
 
-    let boxDistance = 30;
-    let boxSize = 28;
+    const boxDistance = 30;
+    const boxSize = 28;
 
-    let arr: Particle[] = [];
+    const arr: Particle[] = [];
 
     class Particle {
       x: number;
@@ -52,7 +48,7 @@ const Canvas = (props: any) => {
               arr[this.index - 1].propagate(level, intensity - 0.01);
             }
           }
-          let w = Math.ceil(
+          const w = Math.ceil(
             (width - (boxDistance - boxSize) / 2) / boxDistance,
           );
           if (this.index + w < arr.length) {
@@ -132,7 +128,7 @@ const Canvas = (props: any) => {
       ctx.stroke();
     }
 
-    let timer = setInterval(function () {
+    const timer = setInterval(function () {
       draw();
     }, 1000 / 20);
 
@@ -140,13 +136,18 @@ const Canvas = (props: any) => {
 
     function resizeCanvas() {
       if (canvas == null) return;
-      let width = window.innerWidth;
-      let height = document.documentElement.scrollHeight;
+      const width = window.innerWidth;
+      const height = document.documentElement.scrollHeight;
       canvas.width = width;
       canvas.height = height;
     }
 
     resizeCanvas();
+
+    return () => {
+      clearInterval(timer);
+      window.removeEventListener("resize", resizeCanvas, false);
+    };
   }, []);
 
   return (

@@ -1,20 +1,16 @@
-import type { Preview } from "@storybook/react";
-import "@/app/globals.css";
+import type { Preview } from "@storybook/nextjs-vite";
+import "../app/globals.css";
+
+// app/layout.tsx sets the default text colour on <body>, which stories lack.
+document.body.classList.add("text-white");
 
 const preview: Preview = {
   parameters: {
     backgrounds: {
-      default: "dark",
-      values: [
-        {
-          name: "dark",
-          value: "#000",
-        },
-        {
-          name: "light",
-          value: "#fff",
-        },
-      ],
+      options: {
+        dark: { name: "dark", value: "#000" },
+        light: { name: "light", value: "#fff" },
+      },
     },
     controls: {
       matchers: {
@@ -22,6 +18,9 @@ const preview: Preview = {
         date: /Date$/i,
       },
     },
+  },
+  initialGlobals: {
+    backgrounds: { value: "dark" },
   },
 };
 
